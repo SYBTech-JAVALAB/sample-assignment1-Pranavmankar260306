@@ -58,5 +58,7 @@ public class Main {
         System.out.println("\n--- Updated Inventory ---");
         novel.displayInfo();
         textbook.displayInfo();
+
+        System.out.println("hello wirrrld");
     }
 }
